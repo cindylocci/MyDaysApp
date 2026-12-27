@@ -23,31 +23,35 @@
                                 <color key="textColor" red="0.03659660609749614" green="0.79864643499104659" blue="0.76036771588743246" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose your birthday" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ess-Ad-myL">
-                                <rect key="frame" x="88.333333333333329" y="152" width="216.66666666666669" height="24"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Выбери свой день рождения" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ess-Ad-myL">
+                                <rect key="frame" x="44.333333333333343" y="127" width="304.33333333333326" height="24"/>
                                 <fontDescription key="fontDescription" type="system" weight="black" pointSize="20"/>
                                 <color key="textColor" red="0.29245937690000001" green="0.66902141449999997" blue="0.96611279250000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <datePicker contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="date" style="wheels" translatesAutoresizingMaskIntoConstraints="NO" id="PBj-iB-Jel">
-                                <rect key="frame" x="36.666666666666657" y="206" width="320" height="216"/>
+                                <rect key="frame" x="37" y="181" width="320" height="216"/>
                                 <color key="backgroundColor" systemColor="systemPurpleColor"/>
                                 <color key="tintColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <connections>
+                                    <action selector="datePicker:" destination="BYZ-38-t0r" eventType="valueChanged" id="c3d-Xa-IFl"/>
+                                </connections>
                             </datePicker>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ты наслаждешься жизнью ... дней" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="9" translatesAutoresizingMaskIntoConstraints="NO" id="9AO-3w-ft7">
+                                <rect key="frame" x="22" y="557" width="355" height="83.666666666666629"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="35"/>
+                                <color key="textColor" red="0.2157732352" green="0.55600694569999998" blue="0.96611279250000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enjoy every d" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ki1-Vv-hAJ">
                                 <rect key="frame" x="-30" y="812" width="453" height="40"/>
                                 <fontDescription key="fontDescription" name="BodoniOrnamentsITCTT" family="Bodoni Ornaments" pointSize="39"/>
                                 <color key="textColor" red="0.2924593769352884" green="0.66902141454165043" blue="0.96611279249191284" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enjoy every day!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0z3-dh-xF0">
-                                <rect key="frame" x="54.666666666666657" y="79" width="284" height="43"/>
-                                <fontDescription key="fontDescription" name="Optima-ExtraBlack" family="Optima" pointSize="35"/>
-                                <color key="textColor" red="0.036596606099999998" green="0.79864643499999999" blue="0.76036771589999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <nil key="highlightedColor"/>
-                            </label>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sfw-JT-rYR">
-                                <rect key="frame" x="129" y="472" width="135" height="50"/>
+                                <rect key="frame" x="129" y="447" width="135" height="50"/>
+                                <color key="backgroundColor" red="0.09558104009" green="0.59575873239999999" blue="0.96611279250000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="50" id="Fe3-y3-nKp"/>
                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="135" id="g2N-yM-Qqk"/>
@@ -64,11 +68,14 @@
                                     </attributedString>
                                     <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 </buttonConfiguration>
+                                <connections>
+                                    <action selector="resultButtonTaped" destination="BYZ-38-t0r" eventType="touchUpInside" id="F2a-eo-JPM"/>
+                                </connections>
                             </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="You are enjoying life ... days" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="9" translatesAutoresizingMaskIntoConstraints="NO" id="9AO-3w-ft7">
-                                <rect key="frame" x="22" y="582" width="355" height="83.666666666666629"/>
-                                <fontDescription key="fontDescription" type="boldSystem" pointSize="35"/>
-                                <color key="textColor" red="0.2157732352" green="0.55600694569999998" blue="0.96611279250000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Радуйся каждому дню" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0z3-dh-xF0">
+                                <rect key="frame" x="28" y="79" width="350" height="34.666666666666657"/>
+                                <fontDescription key="fontDescription" type="system" weight="black" pointSize="29"/>
+                                <color key="textColor" red="0.036596606099999998" green="0.79864643499999999" blue="0.76036771589999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
@@ -84,17 +91,21 @@
                             <constraint firstItem="Sfw-JT-rYR" firstAttribute="top" secondItem="PBj-iB-Jel" secondAttribute="bottom" constant="50" id="RVv-2Y-hGk"/>
                             <constraint firstItem="5aD-Gc-c0i" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="SdH-rn-n6H"/>
                             <constraint firstItem="Sfw-JT-rYR" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="TVR-xs-a14"/>
-                            <constraint firstItem="Ess-Ad-myL" firstAttribute="top" secondItem="0z3-dh-xF0" secondAttribute="bottom" constant="30" id="U2B-Yr-TuF"/>
+                            <constraint firstItem="Ess-Ad-myL" firstAttribute="top" secondItem="0z3-dh-xF0" secondAttribute="bottom" constant="13.333333333333343" id="U2B-Yr-TuF"/>
                             <constraint firstItem="0z3-dh-xF0" firstAttribute="top" secondItem="5aD-Gc-c0i" secondAttribute="bottom" constant="42" id="a5x-wx-gLe"/>
                             <constraint firstItem="9AO-3w-ft7" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="22" id="fea-8B-h5z"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="9AO-3w-ft7" secondAttribute="trailing" constant="16" id="jFP-xA-gTu"/>
                             <constraint firstAttribute="bottom" secondItem="ki1-Vv-hAJ" secondAttribute="bottom" id="nde-2F-BNw"/>
                             <constraint firstItem="9AO-3w-ft7" firstAttribute="top" secondItem="Sfw-JT-rYR" secondAttribute="bottom" constant="60" id="rwT-jF-I8q"/>
-                            <constraint firstItem="0z3-dh-xF0" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="tEx-OZ-92M"/>
+                            <constraint firstItem="0z3-dh-xF0" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" constant="6.5" id="tEx-OZ-92M"/>
                             <constraint firstItem="Ess-Ad-myL" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="v2C-4E-VzW"/>
                             <constraint firstItem="PBj-iB-Jel" firstAttribute="top" secondItem="Ess-Ad-myL" secondAttribute="bottom" constant="30" id="vtd-vP-rRN"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="infoLabel" destination="9AO-3w-ft7" id="w7l-of-JuC"/>
+                        <outlet property="resultButton" destination="Sfw-JT-rYR" id="vHN-Ma-kBg"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
